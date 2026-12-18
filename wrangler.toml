@@ -41,6 +41,7 @@ APP_SHORT_NAME = "panel"
 ADMIN_IDS = "5763386977"
 BOT_USERNAME = "xuwuyzbot"
 UPDATE_FORK_REPO = "xiaomirootsb/rose-panel-bot"
+TURNSTILE_SITE_KEY = "0x4AAAAAAG2S1IW4Aoc4rsKG"
 
 [previews.vars]
 ENABLE_CHECKIN = "false"
